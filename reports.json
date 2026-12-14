@@ -1,0 +1,65 @@
+{
+  "checked": "2026-12-14",
+  "reports": [
+    [
+      "2026-12-13",
+      "LarpCity",
+      "Unknown",
+      7,
+      10,
+      "On",
+      "Native resolution",
+      "Minimum settings · FSR",
+      "The tester reported worse responsiveness with FSR and frame generation enabled. The base frame rate was not isolated.",
+      "https://www.reddit.com/r/FitGirlRepack/comments/1yjkxn8/"
+    ],
+    [
+      "2026-12-12",
+      "Unspecified port",
+      "OLED",
+      null,
+      null,
+      "Unknown",
+      "720p",
+      "SteamOS 3.9.5 · Native Linux",
+      "Deck Madness gameplay capture. The description does not identify a build or give an FPS range.",
+      "https://www.youtube.com/watch?v=GRg-Z-xYW24"
+    ],
+    [
+      "2026-12-09",
+      "larp-xmem",
+      "Unknown",
+      10,
+      15,
+      "Off",
+      "1280 × 720",
+      "SteamOS 3.9 · FSR 3 Performance",
+      "CachyOS Proton and a custom kernel. The tester reports roughly 12 FPS during play.",
+      "https://www.reddit.com/r/FitGirlRepack/comments/1ygc2jj/"
+    ],
+    [
+      "2026-12-09",
+      "Larp Launcher",
+      "LCD",
+      null,
+      null,
+      "Unknown",
+      "Unspecified",
+      "SteamOS · Gameplay video",
+      "The launcher is identified, but the underlying port version and frame rate are unconfirmed.",
+      "https://www.youtube.com/watch?v=06rkGkIPK6c"
+    ],
+    [
+      "2026-12-07",
+      "SixDeck-VIctory-xmem",
+      "OLED",
+      13,
+      15,
+      "Off",
+      "640 × 360 internal",
+      "Proton Experimental · Tuned Balanced",
+      "The same tester saw 9–11 FPS on stock Balanced. With a 1600 MHz GPU clock and adjusted memory settings, open-world play reached 13–15 FPS. Dense areas fell to 8 FPS. Some textures and water failed to render.",
+      "https://www.reddit.com/r/GTA6unmoderated/comments/1yezni8/"
+    ]
+  ]
+}

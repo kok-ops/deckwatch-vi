@@ -1,6 +1,18 @@
 {
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "reports": [
+    [
+      "2026-12-15",
+      "LarpCity 1.4",
+      "LCD",
+      null,
+      null,
+      "Unknown",
+      "720p",
+      "SteamOS 3.9.8 · Native Linux",
+      "Deck Madness identifies the build as LarpCity 1.4. The video description gives no FPS range or frame generation setting.",
+      "https://www.youtube.com/watch?v=0TDp-YgjjRI"
+    ],
     [
       "2026-12-13",
       "LarpCity",

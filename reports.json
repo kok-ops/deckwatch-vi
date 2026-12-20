@@ -1,6 +1,30 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-20",
   "reports": [
+    [
+      "2026-12-19",
+      "Pengvin",
+      "Unknown",
+      null,
+      null,
+      "Unknown",
+      "Unspecified",
+      "Walking gameplay",
+      "The clip shows walking. Driving performance and a sustained FPS range remain unconfirmed.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1yogmrt/"
+    ],
+    [
+      "2026-12-18",
+      "Pengvin",
+      "Unknown",
+      null,
+      null,
+      "Unknown",
+      "Unspecified",
+      "Steam Deck setup guide and gameplay",
+      "The guide recommends 720p and a 60 FPS target. Neither the capture resolution nor an achieved FPS range is confirmed.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1ynz3ez/"
+    ],
     [
       "2026-12-15",
       "LarpCity 1.4",

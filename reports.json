@@ -5,12 +5,24 @@
       "2026-12-19",
       "Pengvin",
       "Unknown",
-      null,
-      null,
-      "Unknown",
+      11,
+      11,
+      "Off",
       "Unspecified",
-      "Walking gameplay",
-      "The clip shows walking. Driving performance and a sustained FPS range remain unconfirmed.",
+      "City · Walking gameplay",
+      "The tester reported 11 FPS before frame generation. Driving performance and sustained lows are unknown.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1yogmrt/"
+    ],
+    [
+      "2026-12-19",
+      "Pengvin",
+      "Unknown",
+      25,
+      25,
+      "On",
+      "Unspecified",
+      "City · Walking gameplay",
+      "The same tester reported 25 FPS most of the time with frame generation and heavy stuttering. This is a typical reading, not a sustained minimum.",
       "https://www.reddit.com/r/GTA6PCRecomp/comments/1yogmrt/"
     ],
     [
@@ -22,7 +34,7 @@
       "Unknown",
       "Unspecified",
       "Steam Deck setup guide and gameplay",
-      "The guide recommends 720p and a 60 FPS target. Neither the capture resolution nor an achieved FPS range is confirmed.",
+      "The author used a modified December 16 Pengvin build with Deck-specific changes. The guide recommends 720p and a 60 FPS target. Achieved FPS and capture resolution are unconfirmed.",
       "https://www.reddit.com/r/GTA6PCRecomp/comments/1ynz3ez/"
     ],
     [
@@ -75,14 +87,14 @@
     ],
     [
       "2026-12-09",
-      "Larp Launcher",
+      "LarpCity v1.3.0",
       "LCD",
       null,
       null,
-      "Unknown",
-      "Unspecified",
-      "SteamOS · Gameplay video",
-      "The launcher is identified, but the underlying port version and frame rate are unconfirmed.",
+      "On",
+      "1280 × 720",
+      "SteamOS · Series S preset · Windowed · FSR 4.1.2 Performance (640 × 368)",
+      "FSR 3.1.6 2× frame generation, lowest remaining settings, 2000 MB streaming budget, 4 GB UMA and 2 GB swap. No measured FPS range stated.",
       "https://www.youtube.com/watch?v=06rkGkIPK6c"
     ],
     [

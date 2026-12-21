@@ -1,6 +1,18 @@
 {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "reports": [
+    [
+      "2026-12-20",
+      "PengVIn",
+      "Unknown",
+      30,
+      45,
+      "On",
+      "1024 × 640",
+      "Custom Series S · FSR 4 INT8 Ultra Performance · Intel XeFG 2×",
+      "Driving with generated frames. Base FPS unreported. Mostly Low, texture detail, LOD and grass LOD at 0.25. Fast Shaders and Linear Readback on, Load Ray Tracing and Async Compute off, 6 recording threads. Tester reported 8.8 GB VRAM on older builds and 8 GB on the newest, without identifying the recorded build.",
+      "https://www.reddit.com/r/FitGirlRepack/comments/1ypimcz/gta_6_on_steam_deck_3045_fps_2x_fg_pengvin/"
+    ],
     [
       "2026-12-19",
       "Pengvin",
@@ -96,6 +108,18 @@
       "SteamOS · Series S preset · Windowed · FSR 4.1.2 Performance (640 × 368)",
       "FSR 3.1.6 2× frame generation, lowest remaining settings, 2000 MB streaming budget, 4 GB UMA and 2 GB swap. No measured FPS range stated.",
       "https://www.youtube.com/watch?v=06rkGkIPK6c"
+    ],
+    [
+      "2026-12-09",
+      "Mythical-larp",
+      "Unknown",
+      3,
+      13,
+      "Unknown",
+      "960 × 540 internal",
+      "Linux · Upscaled",
+      "The tester reported 3–13 FPS during seaplane gameplay. Output resolution and frame generation were unspecified.",
+      "https://www.reddit.com/r/FitGirlRepack/comments/1yh2j21/gta_vi_on_my_steam_deck_at_313_fps_mythicallarp/"
     ],
     [
       "2026-12-07",

@@ -1,6 +1,30 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-25",
   "reports": [
+    [
+      "2026-12-23",
+      "PengVIn nightly",
+      "Unknown",
+      12,
+      12,
+      "Off",
+      "Unspecified",
+      "Series S · Lowest settings and render scale",
+      "The tester reported about 12 FPS on average without frame generation. On bridges over open water, FPS briefly reached 19 before settling at 15–16. 4 GB UMA buffer and 16 GB swap file. Exact nightly revision unreported.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1yrquuy/pengvin_steam_deck_settings/"
+    ],
+    [
+      "2026-12-23",
+      "PengVIn nightly",
+      "Unknown",
+      20,
+      30,
+      "On",
+      "Unspecified",
+      "Series S · Lowest settings and render scale",
+      "The same tester reported 20–30 FPS with frame generation. The method and multiplier were unspecified. 4 GB UMA buffer and 16 GB swap file. Exact nightly revision unreported.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1yrquuy/pengvin_steam_deck_settings/"
+    ],
     [
       "2026-12-22",
       "Unspecified port",

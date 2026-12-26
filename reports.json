@@ -1,6 +1,18 @@
 {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "reports": [
+    [
+      "2026-12-24",
+      "PengVIn",
+      "LCD",
+      12,
+      13.5,
+      "Unknown",
+      "Unspecified",
+      "Busy city areas · Highest visual quality preset",
+      "Reported dips in base FPS, not an average or 1% low. The pack targets 30 displayed FPS with frame generation, but the tester did not confirm its state during the dips. LCD Deck with 16 GB RAM. The pack specifies 4 GB UMA. Exact build and test resolution unreported.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1ysst83/i_made_a_free_oneclick_pengvin_setup_pack_for/"
+    ],
     [
       "2026-12-23",
       "PengVIn nightly",

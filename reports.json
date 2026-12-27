@@ -1,6 +1,42 @@
 {
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "reports": [
+    [
+      "2026-12-26",
+      "PengVIn 0.3.3",
+      "OLED",
+      null,
+      null,
+      "On",
+      "Unspecified",
+      "SteamOS 3.9.10 Stable · Native Linux · XeSS FG 2×",
+      "Deck Wizard tested from the internal drive. Handheld Vice City and Chapter 1 gameplay with 2× frame generation at 00:00, 10:04 and 16:42. No verified sustained displayed FPS range.",
+      "https://www.youtube.com/watch?v=FIUHNQK7EH8"
+    ],
+    [
+      "2026-12-26",
+      "PengVIn 0.3.3",
+      "OLED",
+      null,
+      null,
+      "Unknown",
+      "Unspecified",
+      "SteamOS 3.9.10 Stable · Native Linux · 15 FPS cap",
+      "Same Deck Wizard test. Chapter 1 at 06:53 is labeled as locked to 15 FPS. The Lucia segment at 13:07 is also labeled 15 FPS. The cap does not establish sustained FPS or confirm that frame generation was disabled.",
+      "https://www.youtube.com/watch?v=FIUHNQK7EH8"
+    ],
+    [
+      "2026-12-24",
+      "PengVIn 0.3.2",
+      "OLED",
+      null,
+      null,
+      "Unknown",
+      "Unspecified",
+      "SteamOS · Driving and on foot",
+      "Ballantatek reports 4 GB UMA, 16 GB SSD swap with ZRAM enabled and a 12 GB GTT setting. The video thumbnail advertises 30–40 FPS, but the sustained range and frame generation state are unconfirmed.",
+      "https://www.youtube.com/watch?v=UNsHCYHfWJU"
+    ],
     [
       "2026-12-24",
       "PengVIn",

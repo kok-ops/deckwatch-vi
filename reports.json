@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "reports": [
     [
       "2026-12-26",
@@ -12,6 +12,18 @@
       "SteamOS 3.9.10 Stable · Native Linux · XeSS FG 2×",
       "Deck Wizard tested from the internal drive. Handheld Vice City and Chapter 1 gameplay with 2× frame generation at 00:00, 10:04 and 16:42. No verified sustained displayed FPS range.",
       "https://www.youtube.com/watch?v=FIUHNQK7EH8"
+    ],
+    [
+      "2026-12-24",
+      "PengVIn",
+      "Unknown",
+      25,
+      30,
+      "On",
+      "Unspecified",
+      "Handheld gameplay · Intel XeFG 2×",
+      "The tester reported 25–30 displayed FPS with the frame rate unlocked and completed the Phoenix theft mission. Base FPS, input latency and exact build were not measured or specified.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1ysxxg3/gta6_steam_deck_w_frame_generator_2530_fps/"
     ],
     [
       "2026-12-26",
@@ -72,6 +84,30 @@
       "Series S · Lowest settings and render scale",
       "The same tester reported 20–30 FPS with frame generation. The method and multiplier were unspecified. 4 GB UMA buffer and 16 GB swap file. Exact nightly revision unreported.",
       "https://www.reddit.com/r/GTA6PCRecomp/comments/1yrquuy/pengvin_steam_deck_settings/"
+    ],
+    [
+      "2026-12-23",
+      "PengVIn 0.3.1",
+      "Unknown",
+      null,
+      null,
+      "On",
+      "Unspecified",
+      "Handheld · Indoor and open-world gameplay",
+      "The tester reported occasional stutters, frame generation blur and severe indoor lighting issues, including dark areas in Jason’s house. No FPS figures were given for PengVIn.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1yrr5cs/gta_6_steam_deck_pengivn_031/"
+    ],
+    [
+      "2026-12-23",
+      "Vodka",
+      "Unknown",
+      7,
+      10,
+      "Unknown",
+      "Unspecified",
+      "Same tester · Steam Deck comparison",
+      "The tester reported an average of 8 FPS for much of the game and did not encounter the indoor lighting issue seen with PengVIn. Vodka revision and frame generation state were unspecified.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1yrr5cs/gta_6_steam_deck_pengivn_031/"
     ],
     [
       "2026-12-22",

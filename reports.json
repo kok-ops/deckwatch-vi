@@ -1,6 +1,30 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "reports": [
+    [
+      "2026-12-26",
+      "PengVIn",
+      "Unknown",
+      35,
+      45,
+      "On",
+      "720p",
+      "TV output · MAKO 2× · FSR 4.1 Lite Balanced",
+      "The tester reported 35–45 displayed FPS with ray tracing on and other settings on Low. Base FPS, exact build and Deck model were unspecified.",
+      "https://www.reddit.com/user/AdAmbitious5633/comments/1ytv9e1/gta_6_on_steam_deck_with_35fps_with_tv/"
+    ],
+    [
+      "2026-12-26",
+      "PengVIn",
+      "OLED",
+      15,
+      25,
+      "Unknown",
+      "Unspecified",
+      "Steam Deck OLED · Settings unreported",
+      "The player reported 15–25 FPS on the OLED Deck without specifying the build, scene or frame generation state.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1ytredd/comment/19uot9rriq5xe/"
+    ],
     [
       "2026-12-26",
       "PengVIn 0.3.3",

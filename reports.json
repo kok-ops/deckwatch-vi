@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "reports": [
     [
       "2026-12-26",
@@ -48,6 +48,18 @@
       "Handheld gameplay · Intel XeFG 2×",
       "The tester reported 25–30 displayed FPS with the frame rate unlocked and completed the Phoenix theft mission. Base FPS, input latency and exact build were not measured or specified.",
       "https://www.reddit.com/r/GTA6PCRecomp/comments/1ysxxg3/gta6_steam_deck_w_frame_generator_2530_fps/"
+    ],
+    [
+      "2026-12-24",
+      "Unspecified port",
+      "Unknown",
+      26,
+      30,
+      "On",
+      "Unspecified",
+      "Driving · Frame generation enabled",
+      "The same player who reported 25–30 FPS in the December 24 PengVIn post reported 26–30 displayed FPS while driving and noted control lag and edge artifacts. This driving report did not confirm the build, frame generation method, model or base FPS.",
+      "https://www.reddit.com/r/GTA6PCRecomp/comments/1yrvvh3/comment/19ulxwetvscw0/"
     ],
     [
       "2026-12-26",

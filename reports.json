@@ -1,6 +1,30 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "reports": [
+    [
+      "2026-12-30",
+      "PengVIn",
+      "OLED",
+      10,
+      10,
+      "Unknown",
+      "Unspecified",
+      "On foot · SteamOS · Mesa RADV · 512 GB OLED",
+      "Larum Lab, single Gamescope reading of 10 FPS (96.7 ms), 12.1 GiB RAM and 7.5 GiB VRAM. Same video as the other December 30 scene. No sustained range, 1% low, build revision or frame generation setting confirmed.",
+      "https://www.youtube.com/watch?v=jDlqdpAu308"
+    ],
+    [
+      "2026-12-30",
+      "PengVIn",
+      "OLED",
+      22,
+      22,
+      "Unknown",
+      "Unspecified",
+      "Seaplane · SteamOS · Mesa RADV · 512 GB OLED",
+      "Larum Lab, single Gamescope reading of 22 FPS (45.9 ms), 11.9 GiB RAM and 7.3 GiB VRAM. Same video as the other December 30 scene. No sustained range, 1% low, build revision or frame generation setting confirmed.",
+      "https://www.youtube.com/watch?v=jDlqdpAu308"
+    ],
     [
       "2026-12-26",
       "PengVIn",

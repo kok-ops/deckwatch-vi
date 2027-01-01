@@ -1,6 +1,30 @@
 {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "reports": [
+    [
+      "2026-12-31",
+      "PengVIn",
+      "LCD",
+      null,
+      null,
+      "On",
+      "Unspecified",
+      "Setup pack v3.2.1 · Full Speed at 100 · Intel XeSS FG 4×",
+      "On the same Deck route, game speed as a percentage of normal rose from 74% to 99% on recommended, 74% to 97% on quick and 66% to 99% on steady. The author reported a cost of 1–4 displayed FPS across the test. Absolute FPS and the PengVIn build were not confirmed.",
+      "https://github.com/Discodave-Glitch/pengvin-deck-pack/releases/tag/v3.2.1"
+    ],
+    [
+      "2026-12-31",
+      "PengVIn",
+      "LCD",
+      null,
+      null,
+      "Unknown",
+      "Unspecified",
+      "Setup pack v3.2.1 · Full Speed at 100 · Original preset",
+      "On the same route, game speed rose from 79% to 99% of normal. The pack documentation does not confirm the original preset’s frame generation setting. The percentages measure simulation speed.",
+      "https://github.com/Discodave-Glitch/pengvin-deck-pack/releases/tag/v3.2.1"
+    ],
     [
       "2026-12-30",
       "PengVIn",

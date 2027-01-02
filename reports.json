@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "reports": [
     [
       "2026-12-31",
@@ -24,6 +24,18 @@
       "Setup pack v3.2.1 · Full Speed at 100 · Original preset",
       "On the same route, game speed rose from 79% to 99% of normal. The pack documentation does not confirm the original preset’s frame generation setting. The percentages measure simulation speed.",
       "https://github.com/Discodave-Glitch/pengvin-deck-pack/releases/tag/v3.2.1"
+    ],
+    [
+      "2026-12-31",
+      "PengVIn",
+      "LCD",
+      45,
+      45,
+      "On",
+      "Unspecified",
+      "Setup pack v3.2.0 · Recommended preset · Intel XeSS FG 4×",
+      "The author reported about 45 displayed FPS in the test run versus 24 on the previous preset. The earlier reading is not a verified base rate. At 4×, number plates could appear doubled. No measured lows or PengVIn revision were reported.",
+      "https://github.com/Discodave-Glitch/pengvin-deck-pack/releases/tag/v3.2.0"
     ],
     [
       "2026-12-30",
